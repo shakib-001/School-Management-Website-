@@ -75,7 +75,7 @@ A fully responsive **School Management Website** built entirely with **vanilla H
 ## 📁 Folder Structure
 
 ```
-Group No_2_23-55352-3_2355347-3_23-55363-3_23-51600-2_Section_H/
+School Management Website/
 ├── index.html
 ├── about.html
 ├── admission.html
